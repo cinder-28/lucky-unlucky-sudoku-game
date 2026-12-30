@@ -1,5 +1,5 @@
-// 《好彩唔好彩•數獨對決》service worker — build 3e13ef22ce12
-const CACHE = "sudoku-duel-3e13ef22ce12";
+// 《好彩唔好彩•數獨對決》service worker — build f2dc18b28bf6
+const CACHE = "sudoku-duel-f2dc18b28bf6";
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE)

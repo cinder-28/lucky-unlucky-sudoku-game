@@ -3,6 +3,7 @@
   "short_name": "數獨對決",
   "description": "二人非同步數獨對決：爭奪 100 個香港日常場景，好彩舒適正常版，唔好彩小倒霉版，隨時復仇挑戰奪回！",
   "lang": "zh-Hant-HK",
+  "id": ".",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
