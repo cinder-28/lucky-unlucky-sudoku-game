@@ -1,0 +1,26 @@
+{
+  "name": "好彩唔好彩•數獨對決",
+  "short_name": "數獨對決",
+  "description": "二人非同步數獨對決：爭奪 100 個香港日常場景，好彩舒適正常版，唔好彩小倒霉版，隨時復仇挑戰奪回！",
+  "lang": "zh-Hant-HK",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf6eb",
+  "theme_color": "#faf6eb",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
